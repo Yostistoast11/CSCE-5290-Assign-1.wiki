@@ -17,4 +17,4 @@ Stop words appear very frequently within the English language. They appear so of
 Since we are not filtering out stop words we do not actually get much information out of the graph as we needed. 9 of the 10 words are stop words and the only thing that we can get from this graph is that Space X is frequently mentioned
 3.  	Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
 Yes figure is a bar chart included within the code.
-![Q3 Chart](https://cdn.discordapp.com/attachments/546454952998993922/883114494585348156/Screenshot_2021-09-02_171247.png)
+![Q3 Chart](https://cdn.discordapp.com/attachments/546454952998993922/883115178252709908/download.png)
