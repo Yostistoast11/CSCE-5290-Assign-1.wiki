@@ -3,7 +3,8 @@ Welcome to the CSCE-5290-Assign-1 wiki!
 #ICE 1
 ## Caleb Yost, Micheal Moore, Ashlyn Woodward, Taylor King, Jibril Moalim
 
-`#import libs
+`
+#import libs
 from bs4 import BeautifulSoup
 import urllib.request
 import nltk
@@ -22,4 +23,5 @@ for token in tokens:
     if token in stopwords.words('english'):
         clean_tokens.remove(token)
 #creat freq distrobutions 
-freq = nltk.FreqDist(clean_tokens)`
+freq = nltk.FreqDist(clean_tokens)
+`
