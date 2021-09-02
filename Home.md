@@ -11,7 +11,7 @@ import nltk
 from nltk.corpus import stopwords
 
 #parse webpage and create tokens
-response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')
+response = urllib.request.urlopen(/'https://en.wikipedia.org/wiki/SpaceX/')
 html = response.read()
 soup = BeautifulSoup(html,"html5lib")
 text = soup.get_text(strip=True)
